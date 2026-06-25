@@ -1,0 +1,18 @@
+{
+  "name": "trabalho-padroes-observer-strategy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplos didáticos dos padrões Observer e Strategy em TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "observer:sem": "tsx observer/sem-padrao.ts",
+    "observer:com": "tsx observer/com-padrao.ts",
+    "strategy:sem": "tsx strategy/sem-padrao.ts",
+    "strategy:com": "tsx strategy/com-padrao.ts",
+    "exemplos": "npm run observer:sem && npm run observer:com && npm run strategy:sem && npm run strategy:com"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
